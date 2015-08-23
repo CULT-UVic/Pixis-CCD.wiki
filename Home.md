@@ -12,6 +12,8 @@ As the figure indicates, PVCAM interact with the hardware of the camera trough d
 
 ##NASA FITSIO
 
+##REGARDING THE APPLICATION/TEST PROGRAMS
+
 ##ON C PROGRAMS
 
 C is general purpose, compiled, platform independent programming language. C source files have a .c extensions, while header files can be recognized from a .h file extension. In order for a C program to be executed, first it must be compiled using a C compiler. One commonly used tool to do this is gcc, which is, by default installed on Linux platforms, and may be easily obtained for other workstations. Assuming a Linux workstation, and given that the working directory in the Terminal is chaned to where the source file is located, the line below compiles a C program, creating and executable.
