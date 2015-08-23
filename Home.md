@@ -25,11 +25,11 @@ This, if the program contain syntax error(s), will fail, and return error massag
 PVCAM software download:<br>
 http://www.photometrics.com/support/software/
 
-PVCAM manual: ftp://ftp.princetoninstruments.com/public/Manuals/Princeton%20Instruments/PVCAM%202.7%20Software%20User%20Manual.pdf
+PVCAM manual:<br> ftp://ftp.princetoninstruments.com/public/Manuals/Princeton%20Instruments/PVCAM%202.7%20Software%20User%20Manual.pdf
 
-NASA FITSIO download & documentation:
+NASA FITSIO download & documentation:<br>
 http://heasarc.gsfc.nasa.gov/fitsio/
 
-GNU GCC C compiler download & documentation:
+GNU GCC C compiler download & documentation:<br>
 https://gcc.gnu.org/
 
