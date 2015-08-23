@@ -9,6 +9,8 @@ PVCAM stands for Photometrics Virtual Camera Access method, and it is an applica
 
 ![PVCAM](http://www.photometrics.com/images/downloads/pvcam.gif)
 
+As the figure indicates, PVCAM interact with the hardware of the camera trough device drivers, and camera specific interface boards, thus implementing all of the hardware functionalities of the given device as required by the application, which itself may include additional, PVCAM independent features, such as converting the output data to a standard file format, or doing diagnostics/error reporting.
+
 ##ON C PROGRAMS
 
 ##USEFUL LINKS
