@@ -12,13 +12,17 @@ As the figure indicates, PVCAM interact with the hardware of the camera trough d
 
 ##NASA FITSIO
 
+Data retrieved from the CCD camera (upon readout) is in the form of a C array of known lenght. This must be converted to a standard file format for astronomy, such as .fits. One way of doing this is employing FITSIO, a set of C library routines made for .fits data manupulation in C, created by NASA. As part of the test image acqusition application "_cult_pixis.c_", there was a function included - "_compile_fits()_" - which builds on these FITSIO routines, and intends to convert the output data to a standard file format.
+
 ##REGARDING THE APPLICATION/TEST PROGRAMS
+
+The application itself is inteded to first initialize the PVCAM library using the "_pl_pvcam_init()_" function call. Then it is to get the camera name (if there is one attached) by calling the"_pl_cam_get_name(0, cam_name)_" routine, which returns the name of the camera by reference to the array/string "_cam_name_", and assigns a camera number, 0, in this case because this is the first camera. This is followed by opening the camera, and reserving all the resources needed for its operation for the user - done by "_ pl_cam_open(cam_name, &hCam, OPEN_EXCLUSIVE)_" - where "_cam_name_" is the name of the camera foudn above, and "_hCam_" is a handle for the camera (just like the ones C uses for file manipulation?). Then data is acquired using the camera by calling the "_acquire(hCam)_" function call, which is responsible for setting up the exposure, doing the exposure, and doing the readout. Lastly, the data is to be converted to .fits format, the resources are freed, and the camera & library are de-initialized - and hopefully we have an image.
 
 ##ON C PROGRAMS
 
 C is general purpose, compiled, platform independent programming language. C source files have a .c extensions, while header files can be recognized from a .h file extension. In order for a C program to be executed, first it must be compiled using a C compiler. One commonly used tool to do this is gcc, which is, by default installed on Linux platforms, and may be easily obtained for other workstations. Assuming a Linux workstation, and given that the working directory in the Terminal is chaned to where the source file is located, the line below compiles a C program, creating and executable.
 
-gcc testfile.c
+>> gcc testfile.c
 
 This, if the program contain syntax error(s), will fail, and return error massage(s). Those will indicate the line of the error in the source file, as well as (not always) the nature of the error. After these error(s) were fixed, the compilation will be succesfull, and a an executable will be created in the working directory, which will enable the user to run the program. 
 
@@ -34,4 +38,3 @@ http://heasarc.gsfc.nasa.gov/fitsio/
 
 GNU GCC C compiler download & documentation:<br>
 https://gcc.gnu.org/
-
